@@ -108,7 +108,6 @@ class TestAddition:
         assert result == pytest.approx(expected)
 
 
-
 class TestSubtraction:
     """Tests for the subtract method."""
 
@@ -141,8 +140,6 @@ class TestSubtraction:
         assert calc.subtract(5.5, 2.2) == pytest.approx(3.3)
 
 
-
-
 class TestMultiplication:
     """Tests for the multiply method."""
 
@@ -173,8 +170,6 @@ class TestMultiplication:
     def test_multiply_floats(self):
         calc = Calculator()
         assert calc.multiply(2.5, 2.0) == pytest.approx(5.0)
-
-
 
 
 class TestDivision:
@@ -274,6 +269,3 @@ class TestInputValidation:
         calc = Calculator()
         with pytest.raises(InvalidInputException):
             calc.add(5, -1000001)
-
-
-
